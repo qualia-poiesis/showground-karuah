@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 282752,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-karuah\\dist\\showground-karuah.10d",
+    "path": "\\/?/<workspace>/poiesis/showground-karuah/dist/showground-karuah.10d",
     "sha256": "f9679b95526eef03a95ee0fd4fd334149dfaf75f44c13556262f811aa8c31138"
   },
   "textures": {
