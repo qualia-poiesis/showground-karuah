@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      246.75,
-      7.079999923706055,
-      246.75
+      251.66314697265625,
+      7.386250019073486,
+      251.66314697265625
     ],
     "bounds_min": [
-      -246.75,
-      0.0,
-      -246.75
+      -251.66314697265625,
+      -0.01589583232998848,
+      -251.66314697265625
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 984.8692626953125,
+    "camera_distance": 1004.4821166992188,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      3.5399999618530273,
+      3.6851770877838135,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 984.8692626953125,
+    "requested_camera_distance": 1004.4821166992188,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 16784,
-    "vertex_count": 8562,
+    "triangle_count": 64464,
+    "vertex_count": 32402,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 282752,
-    "path": "\\/?/<workspace>/poiesis/showground-karuah/dist/showground-karuah.10d",
-    "sha256": "f9679b95526eef03a95ee0fd4fd334149dfaf75f44c13556262f811aa8c31138"
+    "bytes": 912128,
+    "path": "\\\\?\\C:\\github\\poiesis\\showground-karuah\\dist\\showground-karuah.10d",
+    "sha256": "621e8094d8aee9cfdd058e2145a5d28bec9cde0b3e6731ed3e296ad5c14119fa"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/showground-karuah.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-karuah\\dist\\showground-karuah.hmc",
+    "hmc_sha256": "4ee8882492fa06ed40702b2e483b03cba81c79c6c578c7a2814f64b52c00689a",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 220267,
-      "camera_distance_applied": 984.8692626953125,
-      "camera_distance_requested": 984.8692626953125,
+      "bytes": 683192,
+      "camera_distance_applied": 1004.4821166992188,
+      "camera_distance_requested": 1004.4821166992188,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        3.5399999618530273,
+        3.6851770877838135,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "9a637b53f7086f6a3e42510d0aee7fa4cbfeb7a56e8bdb865d782db33c6b7655",
-      "width": 2048
+      "height": 768,
+      "sha256": "ff8c66f65a9eacc2682037234536d3d2d5791a84459cca82478a0193bd88d3ec",
+      "width": 768
     },
     {
-      "bytes": 134614,
-      "camera_distance_applied": 984.8692626953125,
-      "camera_distance_requested": 984.8692626953125,
+      "bytes": 670306,
+      "camera_distance_applied": 1004.4821166992188,
+      "camera_distance_requested": 1004.4821166992188,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        3.5399999618530273,
+        3.6851770877838135,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "73a22c0aac25c9a5fdfc6409450e84a12cf9d761cf36987be015839879407f7e",
-      "width": 2048
+      "height": 768,
+      "sha256": "5dc06265b1b8c57d6713f7b51ad798974c737099359593033d06e44ae1c64209",
+      "width": 768
     },
     {
-      "bytes": 134626,
-      "camera_distance_applied": 984.8692626953125,
-      "camera_distance_requested": 984.8692626953125,
+      "bytes": 668868,
+      "camera_distance_applied": 1004.4821166992188,
+      "camera_distance_requested": 1004.4821166992188,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        3.5399999618530273,
+        3.6851770877838135,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "fa3848ff5ab4dc198fd27c18ab0cda05eae184cbad13e2c47f26b3031aeb0cfc",
-      "width": 2048
+      "height": 768,
+      "sha256": "aed758e64acf1fd1b95c885c5d0e6e962b0a1cf25ed6a4c8ca588704fc8e2a34",
+      "width": 768
     }
   ]
 }
