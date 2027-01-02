@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 912128,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-karuah\\dist\\showground-karuah.10d",
+    "path": "showground-karuah/dist/showground-karuah.10d",
     "sha256": "621e8094d8aee9cfdd058e2145a5d28bec9cde0b3e6731ed3e296ad5c14119fa"
   },
   "textures": {
     "asset_key": "outputs/showground-karuah.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-karuah\\dist\\showground-karuah.hmc",
+    "hmc_path": "showground-karuah/dist/showground-karuah.hmc",
     "hmc_sha256": "4ee8882492fa06ed40702b2e483b03cba81c79c6c578c7a2814f64b52c00689a",
     "requested": 0,
     "resident": 0
